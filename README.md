@@ -1,3 +1,6 @@
+[![make.fun · vibration-trend-classification](https://make.fun/badge/vibration-trend-classification.svg)](https://make.fun/bounty/vibration-trend-classification?utm_source=github&utm_medium=readme&utm_campaign=vibration-trend-classification)
+[![rank](https://make.fun/badge/vibration-trend-classification/xfreehome/vibration-trend-20261130/rank.svg)](https://make.fun/bounty/vibration-trend-classification/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=vibration-trend-classification)
+[![reward](https://make.fun/badge/vibration-trend-classification/xfreehome/vibration-trend-20261130/reward.svg)](https://make.fun/bounty/vibration-trend-classification?utm_source=github&utm_medium=readme&utm_campaign=vibration-trend-classification)
 # Vibration trend classification
 
 `main.py` classifies a vibration amplitude series into one of five labels:
